@@ -27,7 +27,7 @@ My rule for any model: report what it does, report what it doesn't, and test it 
 | | |
 |---|---|
 | **82.1%** | two-way identification accuracy on 982 held-out images (chance: 50%) |
-| **p = 0.001** | no one of 1,000 shuffled controls reached it |
+| **p = 0.001** | none of the 1,000 shuffled controls reached it |
 | **~30 s** | per reconstruction run |
 | **7T fMRI** | Natural Scenes Dataset, one subject, 26,688 voxels |
 
